@@ -12,8 +12,6 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 - NLP — Online sexism detection (EXIST 2023 Task 2): BiLSTM vs Transformers on multilingual tweets; full pipeline (cleaning, lemmatization, evaluation)
 - Explainable AI — Classification of sexism with LLMs and prompting (SemEval‑2023 EDOS Task B)
 - Optimization — Sports tournament scheduling (SRR) with CP, SAT, SMT, and MIP
-- Knowledge Graphs — MEMUK: Melodic Musical Knowledge Graph using Music21 + Polifonia ontologies
-- Web — Task list app using React.js, TypeScript, Nest.js (Dilaxia)
 
 ---
 
