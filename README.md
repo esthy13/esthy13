@@ -41,8 +41,8 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 ## GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=esthy13&show_icons=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=esthy13&layout=compact)
-![Pinned Repos](https://github-readme-stats.vercel.app/api/pin/?username=esthy13&repo=<repo-name>&theme=tokyonight)
 
 <!--
 Optional enhancements:
