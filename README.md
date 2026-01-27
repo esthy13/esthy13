@@ -18,7 +18,7 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 ## Skills
 
 - Languages & Frameworks: Python, Java, JavaScript, TypeScript, React, Nest.js
-- Data & AI: Machine Learning, Deep Learning, NLP, Computer Vision, SQL, MongoDB, Matlab
+- Data & AI: Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, SQL, MongoDB, Matlab
 - Practices: data cleaning, lemmatization, explainable classification, optimization modeling
 
 ### Languages
