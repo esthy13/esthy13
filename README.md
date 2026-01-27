@@ -24,17 +24,9 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 - Practices: data cleaning, lemmatization, explainable classification, optimization modeling
 
 ### Languages
-- English — Cambridge First Certificate (B2)
-- French — Baccalauréat Français (B2)
+- English — B2
+- French — B2
 - German — Good level
-
----
-
-## Education
-
-- Master’s in Artificial Intelligence — Alma Mater Studiorum, University of Bologna
-- Master in Violin — Conservatoire G.B. Martini (Nov 2023 – Jul 2025) — 110/110
-- Bachelor in Computer Science for Management — Alma Mater Studiorum (Sep 2021 – Dec 2024) — 110/110 cum laude
 
 ---
 
