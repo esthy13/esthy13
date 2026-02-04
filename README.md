@@ -28,12 +28,14 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 
 ---
 
+
+<!--
 ## GitHub Stats
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=esthy13&layout=compact)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=esthy13&show_icons=true)
-
+-->
 
 <!--
 Optional enhancements:
