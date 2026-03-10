@@ -7,11 +7,23 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 
 ---
 
-## What I’m Working On
 
-- NLP — Online sexism detection (EXIST 2023 Task 2): BiLSTM vs Transformers on multilingual tweets; full pipeline (cleaning, lemmatization, evaluation)
-- Explainable AI — Classification of sexism with LLMs and prompting (SemEval‑2023 EDOS Task B)
-- Optimization — Sports tournament scheduling (SRR) with CP, SAT, SMT, and MIP
+## Future Projects
+
+- 💧 Machine Learning models applied to water distribution networks.
+- 🧍3D Person detection and tracking using monocular vision and depth generation models.
+
+---
+## Currently Studying
+
+### 🌐 Semantic Web & Knowledge Graphs
+RDF, ontologies, linked data and semantic reasoning.
+
+### 👁 3D & 4D Computer Vision
+Human detection, tracking and depth estimation from visual data.
+
+### 🤖 Agentic AI Systems
+Architectures for autonomous agents, self-evolution and safety.
 
 ---
 
