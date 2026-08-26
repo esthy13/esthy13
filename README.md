@@ -7,24 +7,11 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 
 ---
 
-
-## Future Projects
-
-- 💧 Machine Learning models applied to water distribution networks.
-- 🧍3D Person detection and tracking using monocular vision and depth generation models.
-
 ---
 ## Currently Studying
 
-### 🌐 Semantic Web & Knowledge Graphs
-RDF, ontologies, linked data and semantic reasoning.
-
-### 👁 3D & 4D Computer Vision
-Human detection, tracking and depth estimation from visual data.
-
-### 🤖 Agentic AI Systems
-Architectures for autonomous agents, self-evolution and safety.
-
+### Ethics
+### Neroscience
 ---
 
 ## Skills
@@ -34,9 +21,9 @@ Architectures for autonomous agents, self-evolution and safety.
 - Practices: data cleaning, lemmatization, explainable classification, optimization modeling
 
 ### Languages
-- English — B2
-- French — B2
-- German — Good level
+- English — B2/C1
+- French — B2/C1
+- German — B2
 
 ---
 
