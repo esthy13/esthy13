@@ -30,6 +30,7 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 ## 🛠️ Languages and Technologies
 
 **Programming Languages**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
@@ -42,6 +43,7 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
 **AI, Machine Learning and Data Science**
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
@@ -60,6 +62,7 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 ![Gensim](https://img.shields.io/badge/Gensim-F5A623?style=for-the-badge&logoColor=white)
 
 **Web and Mobile Development**
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -74,6 +77,7 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 ![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Agentic AI and Robotics**
+
 ![AgentScope](https://img.shields.io/badge/AgentScope-5B5BD6?style=for-the-badge&logoColor=white)
 ![Mem0](https://img.shields.io/badge/Mem0-111111?style=for-the-badge&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
@@ -83,6 +87,7 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-009688?style=for-the-badge&logoColor=white)
 
 **Databases and Semantic Web**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
@@ -93,11 +98,13 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 ![RDFLib](https://img.shields.io/badge/RDFLib-22577A?style=for-the-badge&logo=python&logoColor=white)
 
 **Optimization and Planning Languages**
+
 ![PDDL](https://img.shields.io/badge/PDDL-5C5470?style=for-the-badge&logoColor=white)
 ![MiniZinc](https://img.shields.io/badge/MiniZinc-DC3C22?style=for-the-badge&logoColor=white)
 ![AMPL](https://img.shields.io/badge/AMPL-005A9C?style=for-the-badge&logoColor=white)
 
 **Development Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
