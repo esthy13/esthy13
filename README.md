@@ -5,9 +5,7 @@
 
 I'm an MSc student in Artificial Intelligence at the University of Bologna, interested in turning research ideas into evaluated prototypes and working software. My interests include applied machine learning, computer vision, responsible AI, and the engineering of intelligent systems.
 
-🎯 **Open to internships in AI/ML Engineering, Full-Stack AI, and AI Research Engineering.**
-
-Outside technology, I value creativity, curiosity, and making time for life beyond the screen.
+Outside technology, I am a violinist 🎻. Music has taught me to combine individual preparation and precision with attentive listening and the coordination needed to create something meaningful as a group
 
 ---
 
