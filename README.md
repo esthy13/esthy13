@@ -75,12 +75,6 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 **Agentic AI and Robotics**
 
 ![AgentScope](https://img.shields.io/badge/AgentScope-5B5BD6?style=for-the-badge&logoColor=white)
-![Mem0](https://img.shields.io/badge/Mem0-111111?style=for-the-badge&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
-![Gymnasium](https://img.shields.io/badge/Gymnasium-0081A7?style=for-the-badge&logoColor=white)
-![Stable Baselines3](https://img.shields.io/badge/Stable_Baselines3-6A5ACD?style=for-the-badge&logoColor=white)
-![MuJoCo](https://img.shields.io/badge/MuJoCo-009688?style=for-the-badge&logoColor=white)
 
 **Databases and Semantic Web**
 
@@ -95,9 +89,7 @@ AI & Data Science • NLP & Computer Vision • Web Development • Android Deve
 
 **Optimization and Planning Languages**
 
-![PDDL](https://img.shields.io/badge/PDDL-5C5470?style=for-the-badge&logoColor=white)
 ![MiniZinc](https://img.shields.io/badge/MiniZinc-DC3C22?style=for-the-badge&logoColor=white)
-![AMPL](https://img.shields.io/badge/AMPL-005A9C?style=for-the-badge&logoColor=white)
 
 **Development Tools**
 
