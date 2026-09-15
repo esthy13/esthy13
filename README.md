@@ -10,11 +10,6 @@ Outside technology, I am a violinist 🎻. Music has taught me to combine indivi
 ---
 
 ## 📚 Currently Studying
-**3D Person Detection and Tracking Using Monocular Vision and Depth Generation Models**
-
-Evaluating monocular depth-generation models for 3D person detection and tracking against stereo-camera and LiDAR measurements.
-→ [View the project repository](https://github.com/esthy13/monocular-depth-estimation)
-
 **Ethics in Artificial Intelligence**
 
 Exploring the ethical, social, and legal implications of AI, including bias, responsibility, transparency, and human oversight.
