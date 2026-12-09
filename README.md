@@ -3,8 +3,6 @@
 [![GitHub followers](https://img.shields.io/github/followers/esthy13?label=Follow\&style=social)](https://github.com/esthy13)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-giulianoesther-0A66C2?logo=linkedin)](https://www.linkedin.com/in/giulianoesther)
 
-# Hi there, I'm Esther Giuliano 👋
-
 I'm an MSc student in Artificial Intelligence at the University of Bologna, interested in turning research ideas into evaluated prototypes and working software. My interests include applied machine learning, intelligent systems, responsible AI, and software engineering.
 
 ## 🚀 Currently Working On
