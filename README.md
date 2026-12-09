@@ -3,22 +3,23 @@
 [![GitHub followers](https://img.shields.io/github/followers/esthy13?label=Follow\&style=social)](https://github.com/esthy13)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-giulianoesther-0A66C2?logo=linkedin)](https://www.linkedin.com/in/giulianoesther)
 
-I'm an MSc student in Artificial Intelligence at the University of Bologna, interested in turning research ideas into evaluated prototypes and working software. My interests include applied machine learning, computer vision, responsible AI, and the engineering of intelligent systems.
+# Hi there, I'm Esther Giuliano 👋
 
-Outside technology, I am a violinist 🎻. Music has taught me to combine individual preparation and precision with attentive listening and the coordination needed to create something meaningful as a group
+I'm an MSc student in Artificial Intelligence at the University of Bologna, interested in turning research ideas into evaluated prototypes and working software. My interests include applied machine learning, intelligent systems, responsible AI, and software engineering.
 
----
+## 🚀 Currently Working On
 
-## 📚 Currently Studying
-**Ethics in Artificial Intelligence**
+**🥟 Tortellino — Urban Mobility Optimization**
 
-Exploring the ethical, social, and legal implications of AI, including bias, responsibility, transparency, and human oversight.
+Exploring data-driven public transport optimization through traffic simulation and multi-objective optimization, with particular attention to accessibility, fairness, and the impact of mobility decisions across the city of Bologna.
 
-**Cognition and Neuroscience**
+**🚌 Master's Thesis — Applied AI for Public Transport | TPER**
 
-Studying how neural mechanisms support perception, learning, memory, and decision-making, and how neuroscience can inform artificial intelligence.
+Developing an AI-powered prototype for processing and structuring public transport disruption information, combining natural language processing, large language models, and human-in-the-loop validation.
 
----
+## 🎻 Beyond Technology
+
+I am also a violinist. Music has taught me to combine individual preparation and precision with attentive listening and the coordination needed to create something meaningful as a group.
 
 ## 🛠️ Languages and Technologies
 
